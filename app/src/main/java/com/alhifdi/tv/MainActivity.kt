@@ -170,7 +170,7 @@ fun AlhifdiApp() {
                     Box(Modifier.fillMaxWidth().weight(1f).background(Color.Black, RoundedCornerShape(12.dp)), contentAlignment = Alignment.Center) {
                         AndroidView(
                             factory = { ctx -> PlayerView(ctx).apply {
-                                this.player = player
+                                setPlayer(player)
                                 useController = true
                                 layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
                             } },
